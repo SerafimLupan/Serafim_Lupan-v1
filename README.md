@@ -11,6 +11,3 @@ This repository contains my personal interactive portfolio, designed as a Linux 
   * `certifications` — Earned credentials (FreeCodeCamp JS & Web Design, Generative AI)[cite: 1].
   * `projects` — Personal repositories and security tooling (`CTF_HELPER`, `Local_NetScan`, History website, etc.)[cite: 1].
   * `events.log` — Competition history and achievements in Cybersecurity (DefCamp CTF, National Cyber Security Olympiad) and Robotics[cite: 1].
-
----
-🌐 **Live Demo:** [https://erasmus.serafimlupan.com](https://erasmus.serafimlupan.com)
